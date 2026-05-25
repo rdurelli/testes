@@ -19,3 +19,8 @@ jobs:
       - name: Print
         run: |
           echo "Hello Pai"
+
+      - name: Print using Tree
+        run: |
+          tree
+            
