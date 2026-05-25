@@ -1,0 +1,21 @@
+name: First pipeline
+
+on:
+  push:
+    branches:
+      - main
+      - develop
+      - prod
+
+jobs:
+  
+  ci:  
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v6.0.2
+
+      - name: Print
+        run: |
+          echo "Hello Pai"
